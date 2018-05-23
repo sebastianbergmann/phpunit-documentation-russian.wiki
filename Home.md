@@ -16,11 +16,13 @@ test case class
 - http://easy-code.ru/lesson/php-unit-testing-with-phpunit
 - https://klisl.com/phpunit_Exception_Xdebug.html
 - https://phpprofi.ru/blogs/post/24
+- https://articles.javatalks.ru/articles/4
 
 - https://habr.com/post/116372/
 - https://habr.com/post/138350/
 - https://habr.com/post/56289/
 - https://habr.com/post/89175/
+- https://habr.com/post/162417/
 
 - https://habr.com/post/314032/
 - https://habr.com/post/72716/
