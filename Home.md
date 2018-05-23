@@ -29,11 +29,35 @@ test case class
 - https://habr.com/post/138223/
 - https://habr.com/post/188342/
 - https://habr.com/post/136477/
+- https://habr.com/post/183010/
 
+- http://laravel.su/docs/5.0/testing
+- https://phptime.ru/Fiesta/perevod-nachalo-raboty-s-phpunit-composer-i-omniture-api.html
+- https://symfony.com/legacy/doc/jobeet/1_2/ru/08?orm=Propel
+- https://shurshun.ru/phpunit-ili-eshhe-raz-pro-testirovanie-koda/
+- http://symfony-docs-ru.readthedocs.io/en/latest/testing.html
+- https://symfony.com.ua/doc/current/testing.html
+- https://makedev.org/articles/symfony/testing/phpunit.html
+- https://laravel.ru/docs/v5/testing
+- https://myrusakov.ru/php-unit-testing.html
+- http://devacademy.ru/posts/symfony-2-joboard-yunit-testirovanie/
+- https://russianpenguin.ru/2017/05/20/%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE-%D1%87%D0%B0%D1%81%D1%82%D1%8C-7/
+- https://gist.github.com/codedokode/a455bde7d0748c0a351a
+- http://blog.stevensanderson.com/2009/08/24/writing-great-unit-tests-best-and-worst-practises/
+- http://volter9.github.io/blog/unit-testing/
+- https://elisdn.ru/blog/78/yii2-codeception-testing
 
 ## videos 
 - https://www.youtube.com/watch?v=gRmEpUYaS20
 - https://www.youtube.com/watch?v=6LOmZKJBAN8
+- https://rufilms.net/v-phpunit-%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D1%81%D0%B5%D0%BC%D0%B8%D0%BD%D0%B0%D1%80-F4zJQWFfrgA.html
+- https://coursehunters.net/course/phpunit-testirovanie-s-pomoshchyu-bite
+- https://fwdays.com/en/event/php-frameworks-day-2013/review/iopt-a-kak-zhe-my-budem-eto-testirovat
+
+## books
+- Профессиональное программирование на PHP
+- Экстремальное программирование: разработка через тестирование
+- Паттерны проектирования на платформе .NET
 
 ## DDT
 - https://habr.com/sandbox/110060/
