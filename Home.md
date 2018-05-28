@@ -90,3 +90,4 @@ test case class
 - https://sohabr.net/habr/post/328406/?version=231980
 - http://panda.ispras.ru/~kuliamin/docs/ComMBT-2010-talk-ru.pdf
 - https://www.phpspec.net/en/stable/manual/installation.html
+- http://public.jugru.org/holyjs/2016/spb/day_1/track_3/zvyagin_ryjenkova.pdf
