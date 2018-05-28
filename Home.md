@@ -81,4 +81,12 @@ test case class
 - https://habr.com/company/mailru/blog/336788/
 - https://habr.com/company/badoo/blog/190572/
 
+## ох, что здесь?
 - http://docs.mockery.io/en/latest/
+- https://codeception.com/slides/devconf/
+- https://gist.github.com/vertigra/696e9d92dc72070584e556e2169e850d
+- https://russianpenguin.ru/2017/05/20/%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BE-%D1%87%D0%B0%D1%81%D1%82%D1%8C-7/
+- http://docplayer.ru/46853643-Opyt-testirovaniya-javascript-yunit-testy-velosipedy-moki-bol-i-sravnenie-skrinshotov-tatyana-ryzhenkova-i-sergey-zvyagin-developer-express-inc.html
+- https://sohabr.net/habr/post/328406/?version=231980
+- http://panda.ispras.ru/~kuliamin/docs/ComMBT-2010-talk-ru.pdf
+- https://www.phpspec.net/en/stable/manual/installation.html
