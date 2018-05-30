@@ -32,6 +32,7 @@ test case class
 - https://habr.com/post/188342/
 - https://habr.com/post/136477/
 - https://habr.com/post/183010/
+- https://habr.com/post/169381/
 
 - http://laravel.su/docs/5.0/testing
 - https://phptime.ru/Fiesta/perevod-nachalo-raboty-s-phpunit-composer-i-omniture-api.html
